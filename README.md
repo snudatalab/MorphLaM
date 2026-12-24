@@ -81,13 +81,13 @@ The datasets are available at [Indian Pines](https://engineering.purdue.edu/~bie
 [UCF101](https://www.crcv.ucf.edu/data/UCF101.php), and 
 [CREMI](https://cremi.org/data/).
 
-| Dataset      | Order     | Tensor Size               | # Tensors         | Description |
-|-------------|---------------|--------------------------|---------------------|-|
-| **Indian Pines**  | 3 | $145 \times 1145 \times 200$   | 1   | HSI |
-| **Salinas**   | 3  | $256 \times 128 \times 204$  | 1   | HSI |
-| **DAVIS** | 4  | $24 \times 120 \times 90 \times 3$  | 90   | Video clips |
-| **UCF101** | 4  | $64 \times 120 \times 90 \times 3$       | 101       | Video clips |
-| **CREMI**  | 3  | $96 \times 96 \times 96$       | 60       | Volumetric EM |
+| Dataset          | Order | Tensor Size                        | # Tensors | Description   |
+|------------------|-------|------------------------------------|-----------|---------------|
+| **Indian Pines** | $3$   | $145 \times 1145 \times 200$       | $1$       | HSI           |
+| **Salinas**      | $3$   | $256 \times 128 \times 204$        | $1$       | HSI           |
+| **DAVIS**        | $4$   | $24 \times 120 \times 90 \times 3$ | $90$      | Video clips   |
+| **UCF101**       | $4$   | $64 \times 120 \times 90 \times 3$ | $101$     | Video clips   |
+| **CREMI**        | $3$   | $96 \times 96 \times 96$           | $60$      | Volumetric EM |
 
 ## Reference
 
